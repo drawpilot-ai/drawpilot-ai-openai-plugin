@@ -6,6 +6,19 @@ Create, check and edit architecture diagrams using your [DrawPilot](https://draw
 
 This plugin requires a DrawPilot account and an OpenAI environment that supports plugins with remote MCP servers. If your workspace restricts MCP access, ask an administrator to enable it.
 
+### Install from GitHub with Codex
+
+Run these commands in a terminal with a recent Codex CLI.
+
+```sh
+codex plugin marketplace add https://github.com/drawpilot-ai/drawpilot-ai-openai-plugin.git
+codex plugin add drawpilot@drawpilot-ai
+```
+
+Start a new Codex session, sign in to DrawPilot when prompted and ask “Show my DrawPilot diagram types.”
+
+### Build a ZIP for upload
+
 To build the upload package from a checkout, run this command from the repository root.
 
 ```sh
