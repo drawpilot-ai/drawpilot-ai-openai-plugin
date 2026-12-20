@@ -1,0 +1,49 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "drawpilot",
+  "version": "0.2.21",
+  "author": {
+    "name": "DrawPilot",
+    "url": "https://drawpilot.ai"
+  },
+  "homepage": "https://drawpilot.ai",
+  "license": "MIT",
+  "keywords": [
+    "architecture-diagrams",
+    "software-architecture",
+    "solution-architecture",
+    "system-design",
+    "c4-model",
+    "diagrams-as-code",
+    "cloud-architecture",
+    "integration",
+    "documentation",
+    "diagrams",
+    "drawpilot",
+    "mcp"
+  ],
+  "description": "Create, check and edit architecture diagrams using your DrawPilot workspace\u2019s diagram types, colours and building blocks.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "DrawPilot",
+        "shortDescription": "Draw architecture diagrams",
+        "longDescription": "Create, check and edit architecture diagrams using your DrawPilot workspace\u2019s diagram types, colours and building blocks.",
+        "developerName": "DrawPilot",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Draw the architecture of this repository and save it in DrawPilot.",
+          "Show my DrawPilot diagram types.",
+          "Check this .drawpilot file without saving it."
+        ],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "privacyPolicyUrl": "https://drawpilot.ai/privacy",
+        "termsOfServiceUrl": "https://drawpilot.ai/terms"
+      }
+    }
+  }
+}
